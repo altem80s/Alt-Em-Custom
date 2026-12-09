@@ -694,3 +694,35 @@ body.waitlist-open { overflow: hidden; }
     resize: vertical;
     font: 1rem/1.4 Georgia, "Times New Roman", serif;
 }
+
+
+/* 2027 Fashion Show registration page */
+.show-page { background: #f7f8fb; }
+.show-main { padding-bottom: 4rem; }
+.show-intro { padding: clamp(2.5rem,7vw,5rem) 0 2rem; text-align: center; }
+.show-intro h1 { font-size: clamp(2.7rem,7vw,5rem); }
+.show-intro p { max-width: 650px; margin: .8rem auto 0; color: #555; }
+.show-form-wrap { width: min(820px,92%); margin: 0 auto; padding: clamp(1.2rem,4vw,2.5rem); background: #fff; border: 2px solid #111; box-shadow: 8px 8px 0 #111; }
+.show-notice { margin: 0 0 1.8rem; padding: .85rem 1rem; border: 1px solid #aaa; background: #f4f4f4; font-size: .95rem; }
+.show-form { display: grid; gap: 1.5rem; }
+.show-fieldset { min-width: 0; margin: 0; padding: 0 0 1.35rem; border: 0; border-bottom: 1px solid #ddd; }
+.show-fieldset legend { width: 100%; margin-bottom: 1rem; font: 700 1.45rem Georgia,"Times New Roman",serif; }
+.show-field { display: grid; gap: .4rem; margin: 0 0 1rem; }
+.show-field:last-child { margin-bottom: 0; }
+.show-field label, .show-label { font-weight: 600; }
+.show-field input:not([type="checkbox"]):not([type="file"]), .show-field textarea, .show-field select {
+ width: 100%; min-height: 46px; padding: .65rem .75rem; border: 1px solid #888; border-radius: 0; background: #fff; color: #111; font: 1rem Georgia,"Times New Roman",serif;
+}
+.show-field textarea { min-height: 115px; resize: vertical; }
+.show-options { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: .65rem; }
+.show-option { display: flex; align-items: center; gap: .55rem; padding: .7rem; border: 1px solid #bbb; }
+.show-option input { width: 18px; height: 18px; accent-color: #111; }
+.show-field input[type="file"] { display: block; width: 100%; padding: .65rem; border: 1px dashed #888; background: #fafafa; font: .95rem Georgia,"Times New Roman",serif; }
+.show-hint { margin: 0; color: #666; font-size: .9rem; }
+.show-measurements { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: .85rem; }
+.show-submit { display: inline-block; justify-self: start; padding: .8rem 1.5rem; border: 2px solid #111; background: #111; color: #fff; font: 700 1rem Georgia,"Times New Roman",serif; opacity: .55; cursor: not-allowed; }
+.show-section[hidden], .show-other[hidden] { display: none !important; }
+@media (max-width: 600px) {
+ .show-form-wrap { box-shadow: 5px 5px 0 #111; }
+ .show-options { grid-template-columns: 1fr 1fr; }
+}
