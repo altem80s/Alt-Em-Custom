@@ -731,3 +731,32 @@ body.waitlist-open { overflow: hidden; }
 .show-tally-embed { width: 100%; min-height: 700px; }
 .show-tally-embed iframe { display: block; width: 100%; min-height: 900px; border: 0; background: transparent; }
 .show-form-wrap:has(.show-tally-embed) { padding: clamp(.5rem,2vw,1.25rem); }
+
+
+/* Runway applications announcement in the open left side of the homepage hero */
+.home-runway-announcement {
+    position: absolute;
+    z-index: 3;
+    top: 42%;
+    left: 7%;
+    width: min(290px, 25%);
+    color: #222;
+    text-align: left;
+}
+.home-runway-announcement p {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+@media (max-width: 700px) {
+    .home-runway-announcement {
+        top: 37%;
+        left: 4%;
+        width: 38%;
+    }
+    .home-runway-announcement p {
+        font-size: clamp(1.1rem, 4.5vw, 1.45rem);
+    }
+}
