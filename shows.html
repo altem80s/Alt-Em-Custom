@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Register for the 2027 Alt Em Custom fashion show.">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="stylesheet" href="styles.css?v=15">
+  <title>Shows | Alt Em Custom</title>
+</head>
+<body class="inner-page show-page">
+<header class="home-header">
+  <a class="home-brand" href="index.html" aria-label="Alt Em Custom home"><img src="LayLogoTB.jpg" alt="Alt Em Custom logo"></a>
+  <nav class="home-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="patterns.html">Patterns</a>
+    <a href="shows.html" aria-current="page">Shows</a>
+  </nav>
+  <div class="home-header-icons">
+    <span class="header-icon header-search" aria-hidden="true"></span>
+    <span class="header-icon header-account" aria-hidden="true"></span>
+    <button class="header-icon header-bag cart-open" type="button" data-cart-open aria-label="Open shopping cart"><span class="cart-count" data-cart-count hidden>0</span></button>
+  </div>
+</header>
+<main class="show-main">
+  <section class="show-intro">
+    <div class="wrap">
+      <p class="eyebrow">Alt Em Custom Presents</p>
+      <h1>2027 Fashion Show</h1>
+      <p>Register your interest in participating in the 2027 fashion show. Select every role that applies to you and complete the relevant sections below.</p>
+    </div>
+  </section>
+  <section class="show-form-wrap" aria-labelledby="registration-title">
+    <h2 id="registration-title" class="visually-hidden">Register for the 2027 Fashion Show</h2>
+    <p class="show-notice"><strong>Registration preview:</strong> This form is not connected yet. Information and files entered here will not be submitted or saved.</p>
+    <form class="show-form" id="show-registration" onsubmit="return false">
+      <fieldset class="show-fieldset">
+        <legend>General Information</legend>
+        <div class="show-field">
+          <span class="show-label">I want to be: <span aria-hidden="true">*</span></span>
+          <div class="show-options">
+            <label class="show-option"><input type="checkbox" name="role" value="model" data-role> Model</label>
+            <label class="show-option"><input type="checkbox" name="role" value="designer" data-role> Designer</label>
+            <label class="show-option"><input type="checkbox" name="role" value="stylist" data-role> Stylist</label>
+            <label class="show-option"><input type="checkbox" name="role" value="vendor" data-role> Vendor</label>
+            <label class="show-option"><input type="checkbox" name="role" value="other" data-role> Other</label>
+          </div>
+          <div class="show-field show-other" id="other-role" hidden><label for="other-role-text">Please specify</label><input id="other-role-text" type="text" placeholder="Tell us what role you have in mind"></div>
+          <p class="show-hint">Select all that apply.</p>
+        </div>
+        <div class="show-field"><label for="full-name">My full name is: *</label><input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Full name" required></div>
+        <div class="show-field"><label for="stage-name">Preferred or stage name / brand name, if you have one:</label><input id="stage-name" name="stageName" type="text" placeholder="Name or brand"></div>
+        <div class="show-field"><label for="email">Email address: *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+      </fieldset>
+      <fieldset class="show-fieldset show-section" id="model-section" hidden>
+        <legend>Models Only</legend>
+        <div class="show-field"><label for="model-headshot">Upload one clear headshot: * (required for models)</label><input id="model-headshot" name="headshot" type="file" accept="image/*"><p class="show-hint">It does not have to be professional. A clear photo of your face is perfect.</p></div>
+        <div class="show-field"><label for="model-photos">Upload up to 3 body shots or modeling images:</label><input id="model-photos" name="modelPhotos" type="file" accept="image/*" multiple><p class="show-hint">You can select up to 3 images.</p></div>
+        <div class="show-field">
+          <span class="show-label">Measurements</span>
+          <p class="show-hint">Please include the unit (inches or centimeters).</p>
+          <div class="show-measurements">
+            <div class="show-field"><label for="bust">Bust</label><input id="bust" name="bust" type="text" placeholder="e.g. 35 in"></div>
+            <div class="show-field"><label for="waist">Waist</label><input id="waist" name="waist" type="text" placeholder="e.g. 27 in"></div>
+            <div class="show-field"><label for="hips">Hips</label><input id="hips" name="hips" type="text" placeholder="e.g. 37 in"></div>
+            <div class="show-field"><label for="height">Height</label><input id="height" name="height" type="text" placeholder="e.g. 5 ft 6 in"></div>
+            <div class="show-field"><label for="inseam">Inseam (optional)</label><input id="inseam" name="inseam" type="text" placeholder="e.g. 30 in"></div>
+            <div class="show-field"><label for="shoe-size">Shoe size (optional)</label><input id="shoe-size" name="shoeSize" type="text" placeholder="Shoe size"></div>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset class="show-fieldset show-section" id="designer-section" hidden>
+        <legend>Designers Only</legend>
+        <div class="show-field"><label for="designer-plan">Explain your looks or your plan for what you're going to do:</label><textarea id="designer-plan" name="designerPlan" placeholder="Describe your collection, concept, or presentation plans."></textarea></div>
+        <div class="show-field"><label for="designer-work">Upload up to 3 images of previous work:</label><input id="designer-work" name="designerWork" type="file" accept="image/*" multiple><p class="show-hint">You can select up to 3 images.</p></div>
+        <div class="show-field"><label for="look-count">How many looks do you have planned?</label><input id="look-count" name="lookCount" type="number" min="1" step="1" placeholder="Number of looks"></div>
+      </fieldset>
+      <fieldset class="show-fieldset">
+        <legend>Social Media</legend>
+        <div class="show-field"><label for="social">Instagram or other social media handles:</label><textarea id="social" name="social" placeholder="@username or links to your profiles"></textarea></div>
+      </fieldset>
+      <button class="show-submit" type="button" disabled>Registration opening soon</button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer noir"><div class="wrap"><img src="LayLogoWhite.png" alt="Alt Em Custom logo"><p>Website and all art was designed and created by Emma Shaw. © 2026 Alt Em Custom. All Rights Reserved.</p></div></footer>
+<div class="cart-overlay" data-cart-overlay hidden></div>
+<aside class="cart-drawer" data-cart-drawer hidden role="dialog" aria-modal="true" aria-labelledby="cart-title">
+  <div class="cart-drawer-head"><h2 id="cart-title">Your bag</h2><button class="cart-close" type="button" data-cart-close aria-label="Close shopping cart">×</button></div>
+  <div class="cart-items" data-cart-items><p class="cart-empty">Your bag is empty.</p></div>
+  <div class="cart-summary"><div class="cart-total-row"><strong>Subtotal</strong><strong data-cart-total>$0.00</strong></div><p>Shipping and any applicable taxes are calculated securely at checkout.</p><button class="btn cart-checkout" type="button" data-checkout disabled>Checkout securely</button><p class="cart-feedback" data-cart-feedback role="status"></p></div>
+</aside>
+<script>
+(() => {
+  const roles = [...document.querySelectorAll("[data-role]")];
+  const modelSection = document.getElementById("model-section");
+  const designerSection = document.getElementById("designer-section");
+  const otherRole = document.getElementById("other-role");
+  const headshot = document.getElementById("model-headshot");
+  function updateSections() {
+    const selected = roles.filter(role => role.checked).map(role => role.value);
+    const isModel = selected.includes("model");
+    modelSection.hidden = !isModel;
+    designerSection.hidden = !selected.includes("designer");
+    otherRole.hidden = !selected.includes("other");
+    headshot.required = isModel;
+  }
+  roles.forEach(role => role.addEventListener("change", updateSections));
+})();
+</script>
+<script src="store.js" defer></script>
+</body>
+</html>
