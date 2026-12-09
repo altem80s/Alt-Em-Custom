@@ -726,3 +726,8 @@ body.waitlist-open { overflow: hidden; }
  .show-form-wrap { box-shadow: 5px 5px 0 #111; }
  .show-options { grid-template-columns: 1fr 1fr; }
 }
+
+
+.show-tally-embed { width: 100%; min-height: 700px; }
+.show-tally-embed iframe { display: block; width: 100%; min-height: 900px; border: 0; background: transparent; }
+.show-form-wrap:has(.show-tally-embed) { padding: clamp(.5rem,2vw,1.25rem); }
