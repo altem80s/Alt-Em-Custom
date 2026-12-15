@@ -823,3 +823,37 @@ body.waitlist-open { overflow: hidden; }
   .design-lab-benefits { grid-template-columns: 1fr; }
   .design-lab-main { width: 88%; }
 }
+
+
+/* Combined Shop page category navigation and sections */
+.shop-category-nav {
+    display: flex;
+    justify-content: center;
+    gap: .8rem;
+    padding: 1.5rem 1rem;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.shop-category-nav a {
+    display: inline-block;
+    min-width: 130px;
+    padding: .65rem 1.4rem;
+    border: 1px solid #111;
+    color: #111;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    font: .82rem Arial, Helvetica, sans-serif;
+    transition: background .2s, color .2s;
+}
+.shop-category-nav a:hover { background: #111; color: #fff; }
+.shop-patterns { padding-top: 3.5rem; scroll-margin-top: 1.5rem; }
+.shop-section-intro { width: min(760px, 88%); margin: 0 auto; text-align: center; }
+.shop-section-intro h2 { margin: 0 0 1rem; }
+.shop-section-intro p:last-child { max-width: 680px; margin: 0 auto; }
+.shop-products { scroll-margin-top: 1.5rem; }
+@media (max-width: 500px) {
+    .shop-category-nav { gap: .55rem; }
+    .shop-category-nav a { min-width: 0; flex: 1; padding: .65rem .7rem; }
+}
