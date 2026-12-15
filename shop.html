@@ -16,7 +16,7 @@
     <nav class="home-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="shop.html" aria-current="page">Shop</a>
-        <a href="patterns.html">Patterns</a>
+        
         <a href="shows.html">Shows</a>
         <a href="design-lab.html">Design Lab</a>
     </nav>
@@ -34,15 +34,56 @@
         <div class="shop-hero-copy">
             <h1 id="shop-title">SHOP</h1>
             <p class="shop-hero-subtitle">Limited Edition Handmade Products</p>
-            <p class="shop-hero-description">Every physical piece is currently handmade by the designer. Items are premade and dropped in small batches. Join the waitlist for a sold out product and receive first priority for the next restock.</p>
+            <p class="shop-hero-description">Explore original sewing patterns and limited-edition handmade pieces from ALT EM. My mission is to bring back slow fashion by encouraging people to make their own clothes with beginner-friendly patterns and clear tutorials. Every physical piece is currently handmade by the designer and released in small batches. Join the waitlist for sold-out products to receive first priority on the next restock.</p>
         </div>
         <div class="shop-hero-art">
             <img src="Image5noBG.png" alt="Three models wearing Alt Em Custom gothic fashion pieces">
         </div>
     </section>
 
-    <section class="shop-products" aria-labelledby="products-heading">
-        <h2 id="products-heading">Products:</h2>
+    <nav class="shop-category-nav" aria-label="Shop categories">
+        <a href="#patterns">Patterns</a>
+        <a href="#products">Products</a>
+    </nav>
+
+    <section class="shop-patterns" id="patterns" aria-labelledby="patterns-heading">
+        <div class="shop-section-intro">
+            <p class="eyebrow">Instant Digital Download</p>
+            <h2 id="patterns-heading">Patterns</h2>
+            <p>Fashion is for everyone. Make any of my original designs at home with beginner-friendly patterns—no confusing symbols or vague instructions, just simple sizing options and clear video and picture instructions.</p>
+        </div>
+        <section class="featured-pattern" aria-labelledby="featured-pattern-title">
+            <div class="wrap featured-pattern-layout">
+                <a class="featured-pattern-image" href="https://www.etsy.com/listing/4609103674/bell-sleeve-wrap-top-pattern?transaction_id=5288965389" target="_blank" rel="noopener noreferrer" aria-label="View the Bell Sleeve Wrap Top pattern on Etsy">
+                    <img src="The Bell Sleeve.png" alt="The Bell Sleeve Wrap Top pattern cover, featuring the red velvet wrap top and sewing illustrations">
+                </a>
+                <div class="featured-pattern-copy">
+                    <p class="eyebrow">Number one pick for beginners</p>
+                    <h2 id="featured-pattern-title">The Bell Sleeve Wrap Top</h2>
+                    <h3>Materials Needed:</h3>
+                    <ul>
+                        <li>3 yards of stretch knit fabric (2 yards for half-sized sleeves)</li>
+                        <li>Matching thread</li>
+                        <li>Fabric scissors</li>
+                        <li>Pins</li>
+                        <li>Tailor's chalk or fabric pen</li>
+                        <li>Access to a printer</li>
+                        <li>Tape or glue</li>
+                    </ul>
+                    <h3>What you get:</h3>
+                    <ul>
+                        <li>24-page US Letter print-at-home pattern PDF</li>
+                        <li>6-page illustrated sewing instructions PDF</li>
+                        <li>Video walk-through</li>
+                    </ul>
+                    <a class="btn featured-pattern-button" href="https://www.etsy.com/listing/4609103674/bell-sleeve-wrap-top-pattern?transaction_id=5288965389" target="_blank" rel="noopener noreferrer">Shop pattern on Etsy</a>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="shop-products" id="products" aria-labelledby="products-heading">
+        <h2 id="products-heading">Physical Products</h2>
         <article class="shop-product" aria-label="The Wrap Top">
             <div class="shop-product-controls">
                 <h3>The Wrap Top</h3>
@@ -62,7 +103,7 @@
             <div class="shop-product-status" aria-live="polite">
                 <p class="availability-status" id="wrap-top-status">Sold Out</p>
                 <a class="product-waitlist-link" href="#" id="open-waitlist">Join the waitlist</a>
-                <a class="product-pattern-link" href="patterns.html">Buy the pattern</a>
+                <a class="product-pattern-link" href="#patterns">View the pattern</a>
             </div>
         </article>
     </section>
