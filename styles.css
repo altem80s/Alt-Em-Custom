@@ -800,3 +800,26 @@ body.waitlist-open { overflow: hidden; }
         font-size: .72rem;
     }
 }
+
+
+/* Design Lab */
+.design-lab-page { min-height: 100vh; background: #fff; }
+.design-lab-main { width: min(900px, 90%); margin: 0 auto; padding: clamp(3rem, 8vw, 6rem) 0 5rem; }
+.design-lab-topline { display: flex; justify-content: flex-end; margin-bottom: 1.2rem; }
+.design-lab-terms-link { color: #111; font-size: .9rem; text-underline-offset: 4px; }
+.design-lab-intro { text-align: center; padding: 0 0 3.5rem; }
+.design-lab-intro h1 { margin: 0 0 1rem; font-size: clamp(3.3rem, 8vw, 5.5rem); }
+.design-lab-intro > p:not(.eyebrow) { max-width: 680px; margin: 0 auto 1rem; font-size: 1.12rem; }
+.design-lab-benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.2rem 0; }
+.design-lab-benefit { padding: 1.25rem 1rem; border: 1px solid #bbb; text-align: center; }
+.design-lab-benefit strong { display: block; margin-bottom: .3rem; font: 1.25rem Georgia, "Times New Roman", serif; }
+.design-lab-terms { padding-top: 2.5rem; border-top: 1px solid #bbb; scroll-margin-top: 2rem; }
+.design-lab-terms h2 { margin: 0 0 1.5rem; font-size: clamp(2rem, 5vw, 3rem); }
+.design-lab-terms h3 { margin: 1.5rem 0 .35rem; font: 700 1.05rem Georgia, "Times New Roman", serif; }
+.design-lab-terms p, .design-lab-terms li { line-height: 1.65; }
+.design-lab-terms ul { padding-left: 1.3rem; }
+.design-lab-note { margin-top: 2rem; padding: 1rem; background: #f3f3f3; font-size: .9rem; }
+@media (max-width: 700px) {
+  .design-lab-benefits { grid-template-columns: 1fr; }
+  .design-lab-main { width: 88%; }
+}
