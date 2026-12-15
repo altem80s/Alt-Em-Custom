@@ -778,3 +778,25 @@ body.waitlist-open { overflow: hidden; }
         font-size: clamp(1.1rem, 4.5vw, 1.45rem);
     }
 }
+
+
+/* Small homepage tagline beneath the ALT EM title */
+.home-hero-caption {
+    position: absolute;
+    z-index: 2;
+    left: 29%;
+    bottom: 6%;
+    margin: 0;
+    color: #222;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(.72rem, 1.1vw, .9rem);
+    font-style: italic;
+    letter-spacing: .02em;
+}
+@media (max-width: 700px) {
+    .home-hero-caption {
+        left: 16%;
+        bottom: 3%;
+        font-size: .72rem;
+    }
+}
